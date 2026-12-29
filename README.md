@@ -51,3 +51,7 @@ npm run build
 ## Demo notice
 
 This is a fictional portfolio concept. Limestone & Linen, its team, services, contact information, testimonials, and other business content are demonstration material and do not represent a real company. The quote form does not transmit customer information.
+
+## Asset library for maintainers
+
+Authorized project maintainers should consult the [Echo Unified Asset Library](https://github.com/Ramoomes/Echo/tree/feature/unified-asset-library/asset-library) (private; project filter: `Cleaning-Website`) before creating new reusable design material. This catalogue distinguishes verified storage from design approval. Existing build assets remain in this repository; private Drive identifiers are never published here.
